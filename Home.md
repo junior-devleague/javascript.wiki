@@ -19,7 +19,13 @@
 + link
 + link
 
-### HTML/CSS/JS
+### JS
+
++ https://github.com/junior-devleague/beginner-javascript
++ link
++ link
+
+### HTML/CSS/JS 
 
 + link
 + link
