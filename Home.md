@@ -16,6 +16,7 @@
 ### HTML/CSS
 
 + [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
+> PRE-REQS:
 + link
 + link
 
