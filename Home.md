@@ -15,14 +15,14 @@
 
 ### HTML/CSS
 
-+ link
++ [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
 + link
 + link
 
 ### JS
 
-+ beginner-javascript (Beginner) - https://github.com/junior-devleague/beginner-javascript
-+ link
++ [Beginner] **beginner-javascript** - _Intro to JS_ - https://github.com/junior-devleague/beginner-javascript
++ [Beginner] **pokeDom**- _Intro to DOM and Chrome Dev Tools_ - https://github.com/junior-devleague/pokeDOM
 + link
 
 ### HTML/CSS/JS 
