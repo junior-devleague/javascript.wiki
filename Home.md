@@ -21,7 +21,7 @@
 
 ### JS
 
-+ https://github.com/junior-devleague/beginner-javascript
++ beginner-javascript (Beginner) - https://github.com/junior-devleague/beginner-javascript
 + link
 + link
 
