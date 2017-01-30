@@ -1,7 +1,7 @@
 ## Jr DevLeague List of Projects
 
 ### Git
-+ link
++ https://try.github.io/levels/1/challenges/6
 + link
 
 ### Git/GitHub
