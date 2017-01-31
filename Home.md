@@ -9,25 +9,37 @@
 + link
 
 ### HTML
-+ link
++ [Intermediate] **Jeffs Website (TFR)** - _Intro to Linking Multiple HTML Files_ - https://github.com/junior-devleague/jeffsWebsiteTFR
 + link
 + link
 
 ### HTML/CSS
 
 + [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
-> PRE-REQS:
-+ link
-+ link
++ [Beginner] **Pet Store** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/pet-store
++ [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
++ [Intermediate] **CSS Animate** - _Intro to CSS Animations and Transform_ - https://github.com/junior-devleague/css-animate
+
 
 ### JS
 
-+ [Beginner] **beginner-javascript** - _Intro to JS_ - https://github.com/junior-devleague/beginner-javascript
++ [Beginner] **Beginner Javascript** - _Intro to JS_ - https://github.com/junior-devleague/beginner-javascript
 + [Beginner] **pokeDom**- _Intro to DOM and Chrome Dev Tools_ - https://github.com/junior-devleague/pokeDOM
-+ [Intermediate] **music-jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
++ [Beginner] **Camping Accident (TFR)** - _Beginner DOM Manipulation_ - https://github.com/junior-devleague/campingAccidentTFR
++ [Beginner] **Youtuber Problems (TFR)** - _Intro to HTML5 Video Player_ - https://github.com/junior-devleague/youtuberProblemsTFR
++ [Beginner] **Eat Humans (TFR)** - _Beginner Array/Conditionals_ - https://github.com/junior-devleague/eatHumansTFR
++ [Intermediate] **Earth Melting (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/earthMeltingTFR
++ [Intermediate] **Red Ristan (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/redRistanTFR
++ [Intermediate] **Array-For-Loops** - _Intermediate Array/DOM/For Loop_ - https://github.com/junior-devleague/Array-For-Loops
++ [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
++ [Intermediate] **Rando Bieb** - _Intro to For Loops_ - https://github.com/junior-devleague/rando-bieb
++ [Advanced] **Music Jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
 
 ### HTML/CSS/JS 
 
-+ [Intermediate] **pixel-painter** - _Intermediate DOM Manipulation_ - https://github.com/junior-devleague/pixel-painter/tree/master
-+ link
-+ link
++ [Beginner] **Button Clicker Game** - _Intro to event handlers_ - https://github.com/junior-devleague/button-clicker-game
++ [Intermediate] **Fortune Cookie Generator** - _Intermediate DOM Manipulation_ - https://github.com/junior-devleague/fortune-cookie-generator
++ [Intermediate] **Pixel Painter** - _Intermediate DOM Manipulation_ - https://github.com/junior-devleague/pixel-painter/tree/master
++ [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
+
+
