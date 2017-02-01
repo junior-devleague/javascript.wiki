@@ -38,6 +38,7 @@
 ### HTML/CSS/JS 
 
 + [Beginner] **Button Clicker Game** - _Intro to event handlers_ - https://github.com/junior-devleague/button-clicker-game
++ [Intermediate] **Array Click Gallery** - _Intro to Arrays with DOM_ - https://github.com/junior-devleague/array-click-gallery
 + [Intermediate] **Rando Bieb** - _Intro to For Loops with Arrays and DOM_ - https://github.com/junior-devleague/rando-bieb
 + [Intermediate] **Fortune Cookie Generator** - _Intermediate DOM Manipulation_ - https://github.com/junior-devleague/fortune-cookie-generator
 + [Intermediate] **Pixel Painter** - _Intermediate DOM Manipulation_ - https://github.com/junior-devleague/pixel-painter/tree/master
