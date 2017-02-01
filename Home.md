@@ -34,12 +34,14 @@
 + [Intermediate] **Loopy Conditions** - _String Manipulation, Functions, Arrays_ - https://github.com/junior-devleague/loopy_conditions/
 + [Intermediate] **Array-For-Loops** - _Intermediate Array/DOM/For Loop_ - https://github.com/junior-devleague/Array-For-Loops
 + [Intermediate] **Fake Binary (TFR)** - _Intro to Binary Concepts with String Manipulation_ - https://github.com/junior-devleague/fake-binary-TFR
-+ [Intermediate] **Robot Objects (TFR)** - _Intro to Objects, Prototypes, and Instances_ - https://github.com/junior-devleague/robotObjectsTFR
++ [Intermediate] **Escape the Matrix (TFR)** - _Intro to Objects_ - https://github.com/junior-devleague/objects-TFR/
++ [Intermediate] **Robot Objects (TFR)** - _Intro to Object Prototypes and Instances_ - https://github.com/junior-devleague/robotObjectsTFR
 + [Advanced] **Music Jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
 
 ### HTML/CSS/JS 
 
 + [Beginner] **Button Clicker Game** - _Intro to event handlers_ - https://github.com/junior-devleague/button-clicker-game
++ [Beginner] **Red Alert** - _Intro to Event Handlers_ - https://github.com/junior-devleague/redAlert_js
 + [Intermediate] **Array Click Gallery** - _Intro to Arrays with DOM_ - https://github.com/junior-devleague/array-click-gallery
 + [Intermediate] **Rando Bieb** - _Intro to For Loops with Arrays and DOM_ - https://github.com/junior-devleague/rando-bieb
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
