@@ -16,8 +16,8 @@
 ### HTML/CSS
 
 + [Beginner] **Eagle Justice League** - _Intro to HTML Structure and Basic Styling_ - https://github.com/junior-devleague/eagle-justice-league
-+ [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
 + [Beginner] **Pet Store** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/pet-store
++ [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
 + [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
 + [Intermediate] **CSS Animate** - _Intro to CSS Animations and Transform_ - https://github.com/junior-devleague/css-animate
 
@@ -40,7 +40,7 @@
 
 ### HTML/CSS/JS 
 
-+ [Beginner] **Button Clicker Game** - _Intro to event handlers_ - https://github.com/junior-devleague/button-clicker-game
++ [Beginner] **Button Clicker Game** - _Intro to Event handlers_ - https://github.com/junior-devleague/button-clicker-game
 + [Beginner] **Red Alert** - _Intro to Event Handlers_ - https://github.com/junior-devleague/redAlert_js
 + [Intermediate] **Array Click Gallery** - _Intro to Arrays with DOM_ - https://github.com/junior-devleague/array-click-gallery
 + [Intermediate] **Rando Bieb** - _Intro to For Loops with Arrays and DOM_ - https://github.com/junior-devleague/rando-bieb
