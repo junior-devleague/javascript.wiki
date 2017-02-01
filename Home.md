@@ -34,6 +34,7 @@
 + [Intermediate] **Array-For-Loops** - _Intermediate Array/DOM/For Loop_ - https://github.com/junior-devleague/Array-For-Loops
 + [Intermediate] **Fake Binary (TFR)** - _Intro to Binary Concepts with String Manipulation_ - https://github.com/junior-devleague/fake-binary-TFR
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
++ [Intermediate] **Robot Objects (TFR)** - _Intro to Objects, Prototypes, and Instances_ - https://github.com/junior-devleague/robotObjectsTFR
 + [Advanced] **Music Jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
 
 ### HTML/CSS/JS 
