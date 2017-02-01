@@ -30,6 +30,7 @@
 + [Beginner] **Eat Humans (TFR)** - _Beginner Array/Conditionals_ - https://github.com/junior-devleague/eatHumansTFR
 + [Intermediate] **Earth Melting (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/earthMeltingTFR
 + [Intermediate] **Red Ristan (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/redRistanTFR
++ [Intermediate] **Loopy Conditions** - _String Manipulation, Functions, Arrays_ - https://github.com/junior-devleague/loopy_conditions/
 + [Intermediate] **Array-For-Loops** - _Intermediate Array/DOM/For Loop_ - https://github.com/junior-devleague/Array-For-Loops
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
 + [Advanced] **Music Jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
