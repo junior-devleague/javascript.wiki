@@ -15,6 +15,7 @@
 
 ### HTML/CSS
 
++ [Beginner] **Eagle Justice League** - _Intro to HTML Structure_ - https://github.com/junior-devleague/eagle-justice-league
 + [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
 + [Beginner] **Pet Store** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/pet-store
 + [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
