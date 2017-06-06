@@ -2,7 +2,7 @@
 
 ### Git
 + https://try.github.io/levels/1/challenges/6
-+ link
++ [Intermediate] **Lets Git It Together** - _GitHub Flow and Collaboration Intro_ - https://github.com/junior-devleague/lets-git-it-together
 
 ### Git/GitHub
 + link
@@ -21,7 +21,6 @@
 + [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
 + [Intermediate] **CSS Animate** - _Intro to CSS Animations and Transform_ - https://github.com/junior-devleague/css-animate
 
-
 ### JS
 
 + [Beginner] **Beginner Javascript** - _Intro to JS_ - https://github.com/junior-devleague/beginner-javascript
@@ -29,7 +28,12 @@
 + [Beginner] **Camping Accident (TFR)** - _Beginner DOM Manipulation_ - https://github.com/junior-devleague/campingAccidentTFR
 + [Beginner] **Youtuber Problems (TFR)** - _Intro to HTML5 Video Player_ - https://github.com/junior-devleague/youtuberProblemsTFR
 + [Beginner] **Eat Humans (TFR)** - _Beginner Array/Conditionals_ - https://github.com/junior-devleague/eatHumansTFR
-+ [Beginner] **C3 Example** - Beginner Data Visualization - https://github.com/junior-devleague/c3-example
++ [Beginner] **C3 Example** - _JS - Beginner Data Visualization with C3.js_ - https://github.com/junior-devleague/c3-example
++ [Beginner] **Compliment Generator** - _Intro to Functions, Arrays, Math.floor, and Math.random_ - https://github.com/junior-devleague/compliment-generator
++ [Beginner] **Conditionals Loops Functions** - _Intro to Functions, Nested Conditionals, and For Loops_ - https://github.com/junior-devleague/conditionals-loops-functions
++ [Beginner] **Secret Messages** - _Intro to Functions, Conditionals, and For Loops_ - https://github.com/junior-devleague/secret-messages
++ [Intermediate] **1D Array** - _Intro to 1D Arrays_ - https://github.com/junior-devleague/1D-array
++ [Intermediate] **Objects** - _2D Arrays and Intro to Objects_ - https://github.com/junior-devleague/objects
 + [Intermediate] **Earth Melting (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/earthMeltingTFR
 + [Intermediate] **Red Ristan (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/redRistanTFR
 + [Intermediate] **Loopy Conditions** - _String Manipulation, Functions, Arrays_ - https://github.com/junior-devleague/loopy_conditions/
@@ -37,17 +41,38 @@
 + [Intermediate] **Fake Binary (TFR)** - _Intro to Binary Concepts with String Manipulation_ - https://github.com/junior-devleague/fake-binary-TFR
 + [Intermediate] **Escape the Matrix (TFR)** - _Intro to Objects_ - https://github.com/junior-devleague/objects-TFR/
 + [Intermediate] **Robot Objects (TFR)** - _Intro to Object Prototypes and Instances_ - https://github.com/junior-devleague/robotObjectsTFR
++ [Intermediate] **Objects, Arrays, DOM, Oh My** - _1D Arrays, Objects, and DOM_ - https://github.com/junior-devleague/objects-arrays-dom-ohmy
++ [Advanced] **Deeper Objects** - _Objects in Arrays, Arrays in Objects, Creating Objects/Object Methods_ -
+ https://github.com/junior-devleague/deeper-objects
 + [Advanced] **Music Jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
++ [Advanced] **Wheeler Phaser** - _Phaser JS game_ - https://github.com/junior-devleague/wheeler-phaser
 
 ### HTML/CSS/JS 
 
 + [Beginner] **Button Clicker Game** - _Intro to Event handlers_ - https://github.com/junior-devleague/button-clicker-game
 + [Beginner] **Red Alert** - _Intro to Event Handlers_ - https://github.com/junior-devleague/redAlert_js
++ [Beginner] **Chatbot Cutie** - _Design Focused Project with Event Handlers and DOM Manipulation_ - https://github.com/junior-devleague/chatbot-cutie
 + [Intermediate] **Array Click Gallery** - _Intro to Arrays with DOM_ - https://github.com/junior-devleague/array-click-gallery
 + [Intermediate] **Rando Bieb** - _Intro to For Loops with Arrays and DOM_ - https://github.com/junior-devleague/rando-bieb
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
 + [Intermediate] **Fortune Cookie Generator** - _Intermediate DOM Manipulation_ - https://github.com/junior-devleague/fortune-cookie-generator
 + [Intermediate] **Pixel Painter** - _Event Handlers with DOM Manipulation_ - https://github.com/junior-devleague/pixel-painter/tree/master
++ [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
++ [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
+##Demos
+
+### Git
 
 
+### CSS
++ [Intermediate] **Straight Flexin** - _Grid and Flexbox Grid Examples_ - https://github.com/junior-devleague/straight-flexin
+### JS
++ [Intermediate] **Local Storage Exercise** - _Intro to Web Storage with localstorage and DOM Manipulation_ - https://github.com/junior-devleague/local-storage-exercise
+
+### HTML, CSS, JS
++ [Intermediate] **UI Examples** - _User Interface Examples (Overlay, Modal)_ - https://github.com/junior-devleague/ui-examples
++ [Intermediate] **Some Bunny Turn Off The Sun** - _JS Toggle Switch for CSS Transitions (For Presentations)_ - https://github.com/junior-devleague/some-bunny-turn-off-the-sun
+
+##Need To Revisit
++ **Navigator Raider** - https://github.com/junior-devleague/navigator-raider - No solutions
