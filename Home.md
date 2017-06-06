@@ -29,6 +29,7 @@
 + [Beginner] **Camping Accident (TFR)** - _Beginner DOM Manipulation_ - https://github.com/junior-devleague/campingAccidentTFR
 + [Beginner] **Youtuber Problems (TFR)** - _Intro to HTML5 Video Player_ - https://github.com/junior-devleague/youtuberProblemsTFR
 + [Beginner] **Eat Humans (TFR)** - _Beginner Array/Conditionals_ - https://github.com/junior-devleague/eatHumansTFR
++ [Beginner] **C3 Example** - Beginner Data Visualization - https://github.com/junior-devleague/c3-example
 + [Intermediate] **Earth Melting (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/earthMeltingTFR
 + [Intermediate] **Red Ristan (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/redRistanTFR
 + [Intermediate] **Loopy Conditions** - _String Manipulation, Functions, Arrays_ - https://github.com/junior-devleague/loopy_conditions/
