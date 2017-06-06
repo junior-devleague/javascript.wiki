@@ -61,7 +61,7 @@
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
 
-##Demos
+## Demos
 
 ### CSS
 + [Intermediate] **Straight Flexin** - _Grid and Flexbox Grid Examples_ - https://github.com/junior-devleague/straight-flexin
@@ -72,5 +72,5 @@
 + [Intermediate] **UI Examples** - _User Interface Examples (Overlay, Modal)_ - https://github.com/junior-devleague/ui-examples
 + [Intermediate] **Some Bunny Turn Off The Sun** - _JS Toggle Switch for CSS Transitions (For Presentations)_ - https://github.com/junior-devleague/some-bunny-turn-off-the-sun
 
-##Need To Revisit
+## Need To Revisit
 + **Navigator Raider** - https://github.com/junior-devleague/navigator-raider - No solutions
