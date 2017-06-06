@@ -60,10 +60,8 @@
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
+
 ##Demos
-
-### Git
-
 
 ### CSS
 + [Intermediate] **Straight Flexin** - _Grid and Flexbox Grid Examples_ - https://github.com/junior-devleague/straight-flexin
