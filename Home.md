@@ -9,7 +9,7 @@
 + link
 
 ### HTML
-+ [Intermediate] **Jeffs Website (TFR)** - _Intro to Linking Multiple HTML Files_ - https://github.com/junior-devleague/jeffsWebsiteTFR
++ [Beginner] **Jeffs Website (TFR)** - _Intro to Linking Multiple HTML Files_ - https://github.com/junior-devleague/jeffsWebsiteTFR
 + link
 + link
 
