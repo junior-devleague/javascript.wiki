@@ -61,16 +61,20 @@
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
 
-## Demos
+## Live Coding Exercises
 
 ### CSS
 + [Intermediate] **Straight Flexin** - _Grid and Flexbox Grid Examples_ - https://github.com/junior-devleague/straight-flexin
+
 ### JS
 + [Intermediate] **Local Storage Exercise** - _Intro to Web Storage with localstorage and DOM Manipulation_ - https://github.com/junior-devleague/local-storage-exercise
 
 ### HTML, CSS, JS
 + [Intermediate] **UI Examples** - _User Interface Examples (Overlay, Modal)_ - https://github.com/junior-devleague/ui-examples
 + [Intermediate] **Some Bunny Turn Off The Sun** - _JS Toggle Switch for CSS Transitions (For Presentations)_ - https://github.com/junior-devleague/some-bunny-turn-off-the-sun
+
+## Demos
+- Need to insert demos! 
 
 ## Need To Revisit
 + **Navigator Raider** - https://github.com/junior-devleague/navigator-raider - No solutions
