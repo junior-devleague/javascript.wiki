@@ -64,6 +64,7 @@
 + [Intermediate] **Pixel Painter** - _Event Handlers with DOM Manipulation_ - https://github.com/junior-devleague/pixel-painter/tree/master
 + [Intermediate] **My Lit Keyboard** - _Audio, Styling, Event Handlers_ - https://github.com/junior-devleague/my-lit-keyboard
 + [Intermediate] **Pop Up Penguin** - _DOM, Basic Functions, CSS Pseudo Selectors Project_ - https://github.com/junior-devleague/pop-up-penguin
++ [Intermediate] **Rock Paper Scissors** - _Rock, Paper, Scissors Game_ - https://github.com/junior-devleague/rock-paper-scissors
 + [Intermediate] **Devmon** - _Audio, Event Listeners, Functions, Conditionals_ - https://github.com/junior-devleague/devmon
 + [Intermediate] **Fireflies** - _MouseEvent ClientX/Y Properties, CSS Changes with JavaScript, CSS Keyframes, Arrays, DOM Hierarchy_ - https://github.com/junior-devleague/fireflies
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
