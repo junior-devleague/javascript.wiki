@@ -80,10 +80,10 @@
 
 ### HTML, CSS, JS
 + [Intermediate] **UI Examples** - _User Interface Examples (Overlay, Modal)_ - https://github.com/junior-devleague/ui-examples
-+ [Intermediate] **Some Bunny Turn Off The Sun** - _JS Toggle Switch for CSS Transitions (For Presentations)_ - https://github.com/junior-devleague/some-bunny-turn-off-the-sun
+
 
 ## Demos
-- Need to insert demos! 
++ (Demo)[Intermediate] **Some Bunny Turn Off The Sun** - _JS Toggle Switch for CSS Transitions (For Presentations)_ - https://github.com/junior-devleague/some-bunny-turn-off-the-sun
 
 ## Need To Revisit
 + **Navigator Raider** - https://github.com/junior-devleague/navigator-raider - No solutions
