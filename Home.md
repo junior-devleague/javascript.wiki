@@ -15,7 +15,11 @@
 
 ### HTML/CSS
 
++ [Beginner] **Color Me** - _Quick Introductory Exercise For New Academy Students_ - https://github.com/junior-devleague/color-me
 + [Beginner] **Eagle Justice League** - _Intro to HTML Structure and Basic Styling_ - https://github.com/junior-devleague/eagle-justice-league
++ [Beginner] **IG-Profile** - _Basics of HTML, CSS Project_ - https://github.com/junior-devleague/ig-profile
++ [Beginner] **Video Player** - _Basics of HTML, CSS Project_ - https://github.com/junior-devleague/video-player
++ [Beginner] **Spotify Playlist** -_Basics of HTML, CSS Project_ - https://github.com/junior-devleague/spotify-playlist
 + [Beginner] **Pet Store** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/pet-store
 + [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
 + [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
@@ -42,6 +46,7 @@
 + [Intermediate] **Escape the Matrix (TFR)** - _Intro to Objects_ - https://github.com/junior-devleague/objects-TFR/
 + [Intermediate] **Robot Objects (TFR)** - _Intro to Object Prototypes and Instances_ - https://github.com/junior-devleague/robotObjectsTFR
 + [Intermediate] **Objects, Arrays, DOM, Oh My** - _1D Arrays, Objects, and DOM_ - https://github.com/junior-devleague/objects-arrays-dom-ohmy
++ [Intermediate] **I Need Pizza** - _Objects and Accessing Nested Objects Exercise_ - https://github.com/junior-devleague/i-need-pizza
 + [Advanced] **Deeper Objects** - _Objects in Arrays, Arrays in Objects, Creating Objects/Object Methods_ -
  https://github.com/junior-devleague/deeper-objects
 + [Advanced] **Music Jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
@@ -57,6 +62,8 @@
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
 + [Intermediate] **Fortune Cookie Generator** - _Intermediate DOM Manipulation_ - https://github.com/junior-devleague/fortune-cookie-generator
 + [Intermediate] **Pixel Painter** - _Event Handlers with DOM Manipulation_ - https://github.com/junior-devleague/pixel-painter/tree/master
++ [Intermediate] **My Lit Keyboard** - _Audio, Styling, Event Handlers_ - https://github.com/junior-devleague/my-lit-keyboard
++ [Intermediate] **Pop Up Penguin** - _DOM, Basic Functions, CSS Pseudo Selectors Project_ - https://github.com/junior-devleague/pop-up-penguin
 + [Intermediate] **Devmon** - _Audio, Event Listeners, Functions, Conditionals_ - https://github.com/junior-devleague/devmon
 + [Intermediate] **Fireflies** - _MouseEvent ClientX/Y Properties, CSS Changes with JavaScript, CSS Keyframes, Arrays, DOM Hierarchy_ - https://github.com/junior-devleague/fireflies
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
