@@ -57,6 +57,7 @@
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
 + [Intermediate] **Fortune Cookie Generator** - _Intermediate DOM Manipulation_ - https://github.com/junior-devleague/fortune-cookie-generator
 + [Intermediate] **Pixel Painter** - _Event Handlers with DOM Manipulation_ - https://github.com/junior-devleague/pixel-painter/tree/master
++ [Intermediate] **Devmon** - _Audio, Event Listeners, Functions, Conditionals_ - https://github.com/junior-devleague/devmon
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
