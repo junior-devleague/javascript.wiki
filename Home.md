@@ -36,6 +36,7 @@
 + [Beginner] **Compliment Generator** - _Intro to Functions, Arrays, Math.floor, and Math.random_ - https://github.com/junior-devleague/compliment-generator
 + [Beginner] **Conditionals Loops Functions** - _Intro to Functions, Nested Conditionals, and For Loops_ - https://github.com/junior-devleague/conditionals-loops-functions
 + [Beginner] **Secret Messages** - _Intro to Functions, Conditionals, and For Loops_ - https://github.com/junior-devleague/secret-messages
++ [Beginner] **Lunchtime - _Warmup exercise for Arrays, Math.Random, and Objects_ _ https://github.com/junior-devleague/lunchtime
 + [Intermediate] **1D Array** - _Intro to 1D Arrays_ - https://github.com/junior-devleague/1D-array
 + [Intermediate] **Objects** - _2D Arrays and Intro to Objects_ - https://github.com/junior-devleague/objects
 + [Intermediate] **Earth Melting (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/earthMeltingTFR
