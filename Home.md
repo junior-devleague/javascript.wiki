@@ -34,6 +34,7 @@
 + [Beginner] **Eat Humans (TFR)** - _Beginner Array/Conditionals_ - https://github.com/junior-devleague/eatHumansTFR
 + [Beginner] **C3 Example** - _JS - Beginner Data Visualization with C3.js_ - https://github.com/junior-devleague/c3-example
 + [Beginner] **Compliment Generator** - _Intro to Functions, Arrays, Math.floor, and Math.random_ - https://github.com/junior-devleague/compliment-generator
++ [Beginner] **Iffy** - _Introduction to If Statements and Input Tags_ - https://github.com/junior-devleague/iffy
 + [Beginner] **Conditionals Loops Functions** - _Intro to Functions, Nested Conditionals, and For Loops_ - https://github.com/junior-devleague/conditionals-loops-functions
 + [Beginner] **Secret Messages** - _Intro to Functions, Conditionals, and For Loops_ - https://github.com/junior-devleague/secret-messages
 + [Beginner] **Lunchtime** - _Warmup exercise for Arrays, Math.Random, and Objects_ _ https://github.com/junior-devleague/lunchtime
@@ -48,6 +49,7 @@
 + [Intermediate] **Robot Objects (TFR)** - _Intro to Object Prototypes and Instances_ - https://github.com/junior-devleague/robotObjectsTFR
 + [Intermediate] **Objects, Arrays, DOM, Oh My** - _1D Arrays, Objects, and DOM_ - https://github.com/junior-devleague/objects-arrays-dom-ohmy
 + [Intermediate] **I Need Pizza** - _Objects and Accessing Nested Objects Exercise_ - https://github.com/junior-devleague/i-need-pizza
++ [Intermediate] **Functions Scavenger Hunt** - _Warmup Exercise to Review Functions, Arrays, and Objects_ - https://github.com/junior-devleague/functions-scavenger-hunt
 + [Advanced] **Deeper Objects** - _Objects in Arrays, Arrays in Objects, Creating Objects/Object Methods_ -
  https://github.com/junior-devleague/deeper-objects
 + [Advanced] **Music Jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
