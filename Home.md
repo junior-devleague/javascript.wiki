@@ -29,7 +29,7 @@
 
 + [Beginner] **Beginner Javascript** - _Intro to JS_ - https://github.com/junior-devleague/beginner-javascript
 + [Beginner] **pokeDom**- _Intro to DOM and Chrome Dev Tools_ - https://github.com/junior-devleague/pokeDOM
-+ [Beginner] **my-Pokedex**- _Introduction to DOM_ - https://github.com/junior-devleague/my-pokedex
++ [Beginner] **my-Pokedex**- _Intro to DOM_ - https://github.com/junior-devleague/my-pokedex
 + [Beginner] **Camping Accident (TFR)** - _Beginner DOM Manipulation_ - https://github.com/junior-devleague/campingAccidentTFR
 + [Beginner] **Youtuber Problems (TFR)** - _Intro to HTML5 Video Player_ - https://github.com/junior-devleague/youtuberProblemsTFR
 + [Beginner] **Eat Humans (TFR)** - _Beginner Array/Conditionals_ - https://github.com/junior-devleague/eatHumansTFR
