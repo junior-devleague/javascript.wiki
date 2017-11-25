@@ -38,7 +38,10 @@
 + [Beginner] **Iffy** - _Introduction to If Statements and Input Tags_ - https://github.com/junior-devleague/iffy
 + [Beginner] **Conditionals Loops Functions** - _Intro to Functions, Nested Conditionals, and For Loops_ - https://github.com/junior-devleague/conditionals-loops-functions
 + [Beginner] **Secret Messages** - _Intro to Functions, Conditionals, and For Loops_ - https://github.com/junior-devleague/secret-messages
-+ [Beginner] **Lunchtime** - _Warmup exercise for Arrays, Math.Random, and Objects_ _ https://github.com/junior-devleague/lunchtime
++ [Beginner] **Lunchtime** - _Warmup exercise for Arrays, Math.Random, and Objects_ - https://github.com/junior-devleague/lunchtime
++ [Beginner] **All the Likes** - _Introduction to Local Storage_ - https://github.com/junior-devleague/all-the-likes
++ [Beginner] **My Favorite Things** - _Exercise with for loops, arrays, and Event Listeners._ - https://github.com/junior-devleague/my-favorite-things
++ [Beginner] **Guess Who** - _Exercise with Event Listeners._ - https://github.com/junior-devleague/guess-who
 + [Intermediate] **1D Array** - _Intro to 1D Arrays_ - https://github.com/junior-devleague/1D-array
 + [Intermediate] **Objects** - _2D Arrays and Intro to Objects_ - https://github.com/junior-devleague/objects
 + [Intermediate] **Earth Melting (TFR)** - _Mathematical Function_ - https://github.com/junior-devleague/earthMeltingTFR
@@ -51,6 +54,7 @@
 + [Intermediate] **Objects, Arrays, DOM, Oh My** - _1D Arrays, Objects, and DOM_ - https://github.com/junior-devleague/objects-arrays-dom-ohmy
 + [Intermediate] **I Need Pizza** - _Objects and Accessing Nested Objects Exercise_ - https://github.com/junior-devleague/i-need-pizza
 + [Intermediate] **Functions Scavenger Hunt** - _Warmup Exercise to Review Functions, Arrays, and Objects_ - https://github.com/junior-devleague/functions-scavenger-hunt
++ [Intermediate] **Webstorm** - _Local Storage practice with Math.random, Input Tags, and Keyboard Events._ - https://github.com/junior-devleague/webstorm
 + [Advanced] **Deeper Objects** - _Objects in Arrays, Arrays in Objects, Creating Objects/Object Methods_ -
  https://github.com/junior-devleague/deeper-objects
 + [Advanced] **Music Jump** - _Phaser JS game_ - https://github.com/junior-devleague/music-jump
@@ -62,6 +66,8 @@
 + [Beginner] **Red Alert** - _Intro to Event Handlers_ - https://github.com/junior-devleague/redAlert_js
 + [Beginner] **Chatbot Cutie** - _Design Focused Project with Event Handlers and DOM Manipulation_ - https://github.com/junior-devleague/chatbot-cutie
 + [Beginner] **Hamster Dance** - _Intro to Keyboard Events and Switch Statement_ - https://github.com/junior-devleague/hamster-dance
++ [Beginner] **Witch Brew** - _Event Listeners, If Statements, Comparison Operators and Keyframe Animations._ - https://github.com/junior-devleague/witch-brew
++ [Beginner] **Mix Master** - _Event Listeners and Audio Elements._ - https://github.com/junior-devleague/mix-master
 + [Intermediate] **Array Click Gallery** - _Intro to Arrays with DOM_ - https://github.com/junior-devleague/array-click-gallery
 + [Intermediate] **Rando Bieb** - _Intro to For Loops with Arrays and DOM_ - https://github.com/junior-devleague/rando-bieb
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
@@ -72,6 +78,8 @@
 + [Intermediate] **Rock Paper Scissors** - _Rock, Paper, Scissors Game_ - https://github.com/junior-devleague/rock-paper-scissors
 + [Intermediate] **Devmon** - _Audio, Event Listeners, Functions, Conditionals_ - https://github.com/junior-devleague/devmon
 + [Intermediate] **Fireflies** - _MouseEvent ClientX/Y Properties, CSS Changes with JavaScript, CSS Keyframes, Arrays, DOM Hierarchy_ - https://github.com/junior-devleague/fireflies
++ [Intermediate] **Night of the Zombies** - _https://github.com/junior-devleague/night-of-the-zombies_ - https://github.com/junior-devleague/night-of-the-zombies
++ [Intermediate] **Christmas Countdown** - _Introduction to the JS Date Object, setInterval, and CSS Keyframe Animations._ - https://github.com/junior-devleague/christmas-countdown
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
@@ -88,8 +96,8 @@
 + [Intermediate] **UI Examples** - _User Interface Examples (Overlay, Modal)_ - https://github.com/junior-devleague/ui-examples
 
 ### Maya
-+ [Beginner/Intermediate] **Maya Summer 2017 3D Worlds Course - _Introduction to Maya (5 days)_ - https://github.com/junior-devleague/maya-3D-worlds
-+ [Beginner/Intermediate] **Maya Summer 2017 Game Werks Course - _Introduction to Maya and Game Design Principles (4 days)_ - https://github.com/junior-devleague/maya-game-werks 
++ [Beginner/Intermediate] **Maya Summer 2017 3D Worlds Course** - _Introduction to Maya (5 days)_ - https://github.com/junior-devleague/maya-3D-worlds
++ [Beginner/Intermediate] **Maya Summer 2017 Game Werks Course** - _Introduction to Maya and Game Design Principles (4 days)_ - https://github.com/junior-devleague/maya-game-werks 
 
 
 ## Demos
