@@ -80,6 +80,7 @@
 + [Intermediate] **Fireflies** - _MouseEvent ClientX/Y Properties, CSS Changes with JavaScript, CSS Keyframes, Arrays, DOM Hierarchy_ - https://github.com/junior-devleague/fireflies
 + [Intermediate] **Night of the Zombies** - _https://github.com/junior-devleague/night-of-the-zombies_ - https://github.com/junior-devleague/night-of-the-zombies
 + [Intermediate] **Christmas Countdown** - _Introduction to the JS Date Object, setInterval, and CSS Keyframe Animations._ - https://github.com/junior-devleague/christmas-countdown
++ [Intermediate] **O Christmas Tree** - _Introduction to HTML Drag and Drop._ - https://github.com/junior-devleague/o-christmas-tree
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
