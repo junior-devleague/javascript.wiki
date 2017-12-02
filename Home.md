@@ -16,6 +16,7 @@
 ### HTML/CSS
 
 + [Beginner] **Color Me** - _Quick Introductory Exercise For New Academy Students_ - https://github.com/junior-devleague/color-me
++ [Beginner] **Wish List** - _Intro to Lists_ - https://github.com/junior-devleague/wish-list
 + [Beginner] **Eagle Justice League** - _Intro to HTML Structure and Basic Styling_ - https://github.com/junior-devleague/eagle-justice-league
 + [Beginner] **IG-Profile** - _Basics of HTML, CSS Project_ - https://github.com/junior-devleague/ig-profile
 + [Beginner] **Video Player** - _Basics of HTML, CSS Project_ - https://github.com/junior-devleague/video-player
@@ -63,7 +64,6 @@
 ### HTML/CSS/JS 
 
 + [Beginner] **Button Clicker Game** - _Intro to Event handlers_ - https://github.com/junior-devleague/button-clicker-game
-+ [Beginner] **Wish List** - _Intro to Lists_ - https://github.com/junior-devleague/wish-list
 + [Beginner] **Red Alert** - _Intro to Event Handlers_ - https://github.com/junior-devleague/redAlert_js
 + [Beginner] **Chatbot Cutie** - _Design Focused Project with Event Handlers and DOM Manipulation_ - https://github.com/junior-devleague/chatbot-cutie
 + [Beginner] **Hamster Dance** - _Intro to Keyboard Events and Switch Statement_ - https://github.com/junior-devleague/hamster-dance
