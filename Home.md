@@ -35,6 +35,7 @@
 + [Beginner] **Youtuber Problems (TFR)** - _Intro to HTML5 Video Player_ - https://github.com/junior-devleague/youtuberProblemsTFR
 + [Beginner] **Eat Humans (TFR)** - _Beginner Array/Conditionals_ - https://github.com/junior-devleague/eatHumansTFR
 + [Beginner] **C3 Example** - _JS - Beginner Data Visualization with C3.js_ - https://github.com/junior-devleague/c3-example
++ [Beginner] **Open the Presents** - _Event Listener Warmup_ - https://github.com/junior-devleague/open-the-presents
 + [Beginner] **Compliment Generator** - _Intro to Functions, Arrays, Math.floor, and Math.random_ - https://github.com/junior-devleague/compliment-generator
 + [Beginner] **Iffy** - _Introduction to If Statements and Input Tags_ - https://github.com/junior-devleague/iffy
 + [Beginner] **Conditionals Loops Functions** - _Intro to Functions, Nested Conditionals, and For Loops_ - https://github.com/junior-devleague/conditionals-loops-functions
