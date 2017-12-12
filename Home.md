@@ -18,6 +18,7 @@
 + [Beginner] **Color Me** - _Quick Introductory Exercise For New Academy Students_ - https://github.com/junior-devleague/color-me
 + [Beginner] **Wish List** - _Intro to Lists_ - https://github.com/junior-devleague/wish-list
 + [Beginner] **Eagle Justice League** - _Intro to HTML Structure and Basic Styling_ - https://github.com/junior-devleague/eagle-justice-league
++ [Beginner] **Portals** - _Intro to Links and Page Jumps_ - https://github.com/junior-devleague/portals
 + [Beginner] **IG-Profile** - _Basics of HTML, CSS Project_ - https://github.com/junior-devleague/ig-profile
 + [Beginner] **Video Player** - _Basics of HTML, CSS Project_ - https://github.com/junior-devleague/video-player
 + [Beginner] **Spotify Playlist** -_Basics of HTML, CSS Project_ - https://github.com/junior-devleague/spotify-playlist
@@ -83,6 +84,8 @@
 + [Intermediate] **Night of the Zombies** - _https://github.com/junior-devleague/night-of-the-zombies_ - https://github.com/junior-devleague/night-of-the-zombies
 + [Intermediate] **Christmas Countdown** - _Introduction to the JS Date Object, setInterval, and CSS Keyframe Animations._ - https://github.com/junior-devleague/christmas-countdown
 + [Intermediate] **O Christmas Tree** - _Introduction to HTML Drag and Drop._ - https://github.com/junior-devleague/o-christmas-tree
++ [Intermediate] **Flashtyper** - _String Methods, Event Handlers, Arrays, and Nodelists._ -
+ https://github.com/junior-devleague/flashtyper
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
