@@ -24,6 +24,7 @@
 + [Beginner] **Spotify Playlist** -_Basics of HTML, CSS Project_ - https://github.com/junior-devleague/spotify-playlist
 + [Beginner] **Pet Store** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/pet-store
 + [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
++ [Beginner] **Cookie Monster** - _Navigation bar, lists, divs and links with some CSS styling_ - https://github.com/junior-devleague/cookie-monster
 + [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
 + [Intermediate] **CSS Animate** - _Intro to CSS Animations and Transform_ - https://github.com/junior-devleague/css-animate
 
@@ -86,6 +87,7 @@
 + [Intermediate] **O Christmas Tree** - _Introduction to HTML Drag and Drop._ - https://github.com/junior-devleague/o-christmas-tree
 + [Intermediate] **Flashtyper** - _String Methods, Event Handlers, Arrays, and Nodelists._ -
  https://github.com/junior-devleague/flashtyper
++ [Intermediate] **Character Puzzle** _Append Child, Math Methods, Functions, setInterval._ - https://github.com/junior-devleague/character-puzzle 
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
