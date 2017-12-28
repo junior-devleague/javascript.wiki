@@ -86,7 +86,7 @@
 + [Intermediate] **Rock Paper Scissors** - _Rock, Paper, Scissors Game_ - https://github.com/junior-devleague/rock-paper-scissors
 + [Intermediate] **Devmon** - _Audio, Event Listeners, Functions, Conditionals_ - https://github.com/junior-devleague/devmon
 + [Intermediate] **Fireflies** - _MouseEvent ClientX/Y Properties, CSS Changes with JavaScript, CSS Keyframes, Arrays, DOM Hierarchy_ - https://github.com/junior-devleague/fireflies
-+ [Intermediate] **Night of the Zombies** - _https://github.com/junior-devleague/night-of-the-zombies_ - https://github.com/junior-devleague/night-of-the-zombies
++ [Intermediate] **Night of the Zombies** - _Objects (Constructors, Methods), Arrays, Keyboard Events_ - https://github.com/junior-devleague/night-of-the-zombies
 + [Intermediate] **Christmas Countdown** - _Introduction to the JS Date Object, setInterval, and CSS Keyframe Animations._ - https://github.com/junior-devleague/christmas-countdown
 + [Intermediate] **O Christmas Tree** - _Introduction to HTML Drag and Drop._ - https://github.com/junior-devleague/o-christmas-tree
 + [Intermediate] **Flashtyper** - _String Methods, Event Handlers, Arrays, and Nodelists._ -
