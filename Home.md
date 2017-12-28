@@ -25,6 +25,7 @@
 + [Beginner] **Pet Store** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/pet-store
 + [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
 + [Beginner] **Cookie Monster** - _Navigation bar, lists, divs and links with some CSS styling_ - https://github.com/junior-devleague/cookie-monster
++ [Beginner] **Goals Card** -_Ordered Lists, Divs, and Headers_ - https://github.com/junior-devleague/goals-card
 + [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
 + [Intermediate] **CSS Animate** - _Intro to CSS Animations and Transform_ - https://github.com/junior-devleague/css-animate
 
@@ -42,6 +43,7 @@
 + [Beginner] **Iffy** - _Introduction to If Statements and Input Tags_ - https://github.com/junior-devleague/iffy
 + [Beginner] **Conditionals Loops Functions** - _Intro to Functions, Nested Conditionals, and For Loops_ - https://github.com/junior-devleague/conditionals-loops-functions
 + [Beginner] **Secret Messages** - _Intro to Functions, Conditionals, and For Loops_ - https://github.com/junior-devleague/secret-messages
++ [Beginner] **Walk Like A Caveman** - _Warmup on If Statements and Keyboard Events._ - https://github.com/junior-devleague/walk-like-a-caveman
 + [Beginner] **Lunchtime** - _Warmup exercise for Arrays, Math.Random, and Objects_ - https://github.com/junior-devleague/lunchtime
 + [Beginner] **All the Likes** - _Introduction to Local Storage_ - https://github.com/junior-devleague/all-the-likes
 + [Beginner] **My Favorite Things** - _Exercise with for loops, arrays, and Event Listeners._ - https://github.com/junior-devleague/my-favorite-things
@@ -72,6 +74,8 @@
 + [Beginner] **Hamster Dance** - _Intro to Keyboard Events and Switch Statement_ - https://github.com/junior-devleague/hamster-dance
 + [Beginner] **Witch Brew** - _Event Listeners, If Statements, Comparison Operators and Keyframe Animations._ - https://github.com/junior-devleague/witch-brew
 + [Beginner] **Mix Master** - _Event Listeners and Audio Elements._ - https://github.com/junior-devleague/mix-master
++ [Beginner] **Boom** - _Warmup to Event Listeners and Audio_ - https://github.com/junior-devleague/boom
++ [Beginner] **Save the Date** - _Divs, Headers, Flexbox and Prompt._ - https://github.com/junior-devleague/save-the-date
 + [Intermediate] **Array Click Gallery** - _Intro to Arrays with DOM_ - https://github.com/junior-devleague/array-click-gallery
 + [Intermediate] **Rando Bieb** - _Intro to For Loops with Arrays and DOM_ - https://github.com/junior-devleague/rando-bieb
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
