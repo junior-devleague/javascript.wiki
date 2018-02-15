@@ -26,6 +26,7 @@
 + [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
 + [Beginner] **Cookie Monster** - _Navigation bar, lists, divs and links with some CSS styling_ - https://github.com/junior-devleague/cookie-monster
 + [Beginner] **Goals Card** -_Ordered Lists, Divs, and Headers_ - https://github.com/junior-devleague/goals-card
++ [Beginner] **Interactive Storybook - _HTML Divs, CSS Position Properties, CSS Keyframe Animation._ - https://github.com/junior-devleague/interactive-storybook
 + [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
 + [Intermediate] **CSS Animate** - _Intro to CSS Animations and Transform_ - https://github.com/junior-devleague/css-animate
 
@@ -76,6 +77,7 @@
 + [Beginner] **Mix Master** - _Event Listeners and Audio Elements._ - https://github.com/junior-devleague/mix-master
 + [Beginner] **Boom** - _Warmup to Event Listeners and Audio_ - https://github.com/junior-devleague/boom
 + [Beginner] **Save the Date** - _Divs, Headers, Flexbox and Prompt._ - https://github.com/junior-devleague/save-the-date
++ [Beginner] **Coqui Frogs** - _Introduction to setTimeout._ - https://github.com/junior-devleague/coqui-frogs
 + [Intermediate] **Array Click Gallery** - _Intro to Arrays with DOM_ - https://github.com/junior-devleague/array-click-gallery
 + [Intermediate] **Rando Bieb** - _Intro to For Loops with Arrays and DOM_ - https://github.com/junior-devleague/rando-bieb
 + [Intermediate] **CMD CTR** - _Intro to Event Handlers_ - https://github.com/junior-devleague/cmd_ctr
@@ -95,6 +97,7 @@
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
++ [Advanced] **Where's My Change** -_Functions, Returning Objects, Math Methods, IIFE, Scope._ - https://github.com/junior-devleague/wheres-my-change
 
 ## Live Coding Exercises
 
