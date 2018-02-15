@@ -26,7 +26,7 @@
 + [Beginner] **Mondrain Project** - _Intro to HTML/CSS_ - https://github.com/junior-devleague/MondrainProject
 + [Beginner] **Cookie Monster** - _Navigation bar, lists, divs and links with some CSS styling_ - https://github.com/junior-devleague/cookie-monster
 + [Beginner] **Goals Card** -_Ordered Lists, Divs, and Headers_ - https://github.com/junior-devleague/goals-card
-+ [Beginner] **Interactive Storybook - _HTML Divs, CSS Position Properties, CSS Keyframe Animation._ - https://github.com/junior-devleague/interactive-storybook
++ [Beginner] **Interactive Storybook** - _HTML Divs, CSS Position Properties, CSS Keyframe Animation._ - https://github.com/junior-devleague/interactive-storybook
 + [Intermediate] **CSS Pseudoselectors** - _Intro to CSS Pseudoselectors_ - https://github.com/junior-devleague/css-pseudoselectors-lesson
 + [Intermediate] **CSS Animate** - _Intro to CSS Animations and Transform_ - https://github.com/junior-devleague/css-animate
 
