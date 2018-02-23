@@ -94,6 +94,7 @@
 + [Intermediate] **Flashtyper** - _String Methods, Event Handlers, Arrays, and Nodelists._ -
  https://github.com/junior-devleague/flashtyper
 + [Intermediate] **Character Puzzle** _Append Child, Math Methods, Functions, setInterval._ - https://github.com/junior-devleague/character-puzzle 
++ [Intermediate] **Treehouse** _HTML Forms, Input Fields, Validation._ - https://github.com/junior-devleague/treehouse
 + [Advanced] **Don't Leave Me Hanging** - _Hangman variation using Conditionals, DOM manipulation, JavaScript event listeners, key codes, arrays, For loops_ - https://github.com/junior-devleague/dont-leave-me-hanging
 + [Advanced] **Match Maker** - _Advanced CSS and Intermediate JS_ - https://github.com/junior-devleague/memories
 + [Advanced] **Sort Display** - _Sort Display_ - https://github.com/junior-devleague/sort-display
