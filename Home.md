@@ -117,6 +117,7 @@
 + [Beginner/Intermediate] **Maya Summer 2017 Game Werks Course** - _Introduction to Maya and Game Design Principles (4 days)_ - https://github.com/junior-devleague/maya-game-werks 
 
 ## Non-Coding Exercises
++ [Icebreaker/Review] **Telephone Charades** - _ A twist on the classic telephone game: pass on charades to represent terms learned in class._ - https://github.com/junior-devleague/telephone-charades
 
 ## Demos
 + (Demo)[Intermediate] **Some Bunny Turn Off The Sun** - _JS Toggle Switch for CSS Transitions (For Presentations)_ - https://github.com/junior-devleague/some-bunny-turn-off-the-sun
