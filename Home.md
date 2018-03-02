@@ -116,6 +116,7 @@
 + [Beginner/Intermediate] **Maya Summer 2017 3D Worlds Course** - _Introduction to Maya (5 days)_ - https://github.com/junior-devleague/maya-3D-worlds
 + [Beginner/Intermediate] **Maya Summer 2017 Game Werks Course** - _Introduction to Maya and Game Design Principles (4 days)_ - https://github.com/junior-devleague/maya-game-werks 
 
+## Non-Coding Exercises
 
 ## Demos
 + (Demo)[Intermediate] **Some Bunny Turn Off The Sun** - _JS Toggle Switch for CSS Transitions (For Presentations)_ - https://github.com/junior-devleague/some-bunny-turn-off-the-sun
