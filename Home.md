@@ -118,6 +118,7 @@
 
 ## Non-Coding Exercises
 + [Icebreaker/Review] **Telephone Charades** - _A twist on the classic telephone game: pass on charades to represent terms learned in class._ - https://github.com/junior-devleague/telephone-charades
++ [Learning Warmup] **Function Actors** - _Energetic movement oriented activity to learn the principles of functions._ - https://github.com/junior-devleague/function-actors
 
 ## Demos
 + (Demo)[Intermediate] **Some Bunny Turn Off The Sun** - _JS Toggle Switch for CSS Transitions (For Presentations)_ - https://github.com/junior-devleague/some-bunny-turn-off-the-sun
