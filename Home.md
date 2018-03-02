@@ -37,6 +37,7 @@
 + [Beginner] **my-Pokedex**- _Intro to DOM_ - https://github.com/junior-devleague/my-pokedex
 + [Beginner] **Camping Accident (TFR)** - _Beginner DOM Manipulation_ - https://github.com/junior-devleague/campingAccidentTFR
 + [Beginner] **Youtuber Problems (TFR)** - _Intro to HTML5 Video Player_ - https://github.com/junior-devleague/youtuberProblemsTFR
++ [Beginner] **I Spy** - _Intro to Objects_ - https://github.com/junior-devleague/i-spy
 + [Beginner] **Eat Humans (TFR)** - _Beginner Array/Conditionals_ - https://github.com/junior-devleague/eatHumansTFR
 + [Beginner] **C3 Example** - _JS - Beginner Data Visualization with C3.js_ - https://github.com/junior-devleague/c3-example
 + [Beginner] **Open the Presents** - _Event Listener Warmup_ - https://github.com/junior-devleague/open-the-presents
