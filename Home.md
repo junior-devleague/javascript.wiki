@@ -120,6 +120,7 @@
 + [Icebreaker/Review] **Telephone Charades** - _A twist on the classic telephone game: pass on charades to represent terms learned in class._ - https://github.com/junior-devleague/telephone-charades
 + [Icebreaker/Review] **Taboo** - _Communicate the concept without using these 'taboo' words._ - https://github.com/junior-devleague/taboo
 + [Icebreaker/Review] **Pictionary** - _Draw and guess the concept!_ - https://github.com/junior-devleague/pictionary
++ [Icebreaker/Review] **Heads Up** - _Have the group explain the term that's on a person's forehead!_ - https://github.com/junior-devleague/heads-up
 + [Learning Warmup] **Function Actors** - _Energetic movement oriented activity to learn the principles of functions._ - https://github.com/junior-devleague/function-actors
 
 ## Demos
