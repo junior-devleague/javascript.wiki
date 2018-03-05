@@ -118,6 +118,7 @@
 
 ## Non-Coding Exercises
 + [Icebreaker/Review] **Telephone Charades** - _A twist on the classic telephone game: pass on charades to represent terms learned in class._ - https://github.com/junior-devleague/telephone-charades
++ [Icebreaker/Review] **Taboo** - _Communicate the concept without using these 'taboo' words._ - https://github.com/junior-devleague/taboo
 + [Learning Warmup] **Function Actors** - _Energetic movement oriented activity to learn the principles of functions._ - https://github.com/junior-devleague/function-actors
 
 ## Demos
